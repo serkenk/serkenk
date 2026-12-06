@@ -14,7 +14,6 @@
   <a href="mailto:serken1004@gmail.com">
     <img src="https://img.shields.io/badge/Email-serken1004%40gmail.com-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Mersin%2C%20T%C3%BCrkiye-0D9488?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 </div>
 
 <br/>
@@ -109,7 +108,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🧠 <a href="https://github.com/serkenk">Notes & Auth API + Hybrid RAG</a></h4>
+      <h4>🧠 <a href="https://github.com/serkenk/sqlalchemy-orm-core">Notes & Auth API + Hybrid RAG</a></h4>
       <p>Asynchronous REST API featuring PyJWT authentication, Redis caching, Qdrant dense/sparse vector storage, Ollama local LLM/embedding pipelines, and Reciprocal Rank Fusion (RRF) hybrid search.</p>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/SQLAlchemy_2.0-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" />
@@ -129,14 +128,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔤 <a href="https://github.com/serkenk/phonetic-transliteration-tr-gr">Fonetik Çevirici (TR ⇄ Grek)</a></h4>
+      <h4>🔤 <a href="https://github.com/serkenk/phonetic-transliteration-tr-gr">Phonetic Transliterator (TR ⇄ Greek)</a></h4>
       <p>Rule-based bidirectional contextual phonetic transliteration engine between Turkish and Greek alphabets with real-time conversion and custom dark-mode desktop GUI.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Regex_Engine-8B5CF6?style=flat-square" />
       <img src="https://img.shields.io/badge/Tkinter_UI-009688?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/serkenk">Discord Automation & Voice Bot</a></h4>
+      <h4>🤖 <a href="https://github.com/serkenk/discord-moderator-bot">Discord Automation & Voice Bot</a></h4>
       <p>Event-driven asynchronous bot providing auditable moderation/activity logging and real-time URL-based voice channel audio streaming over WebSockets.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Discord_API-5865F2?style=flat-square&logo=discord&logoColor=white" />
