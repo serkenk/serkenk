@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 215" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B14" />
+      <stop offset="55%" stop-color="#14112E" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="neon-tri" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <pattern id="iso-grid" width="32" height="18.48" patternUnits="userSpaceOnUse">
+      <path d="M 0 9.24 L 16 0 L 32 9.24 L 16 18.48 Z" fill="none" stroke="#8B5CF6" stroke-width="0.5" stroke-opacity="0.22" />
+    </pattern>
+  </defs>
+  <style>
+    @keyframes pulse { 0%, 100% { stroke-opacity: 0.4; } 50% { stroke-opacity: 1; } }
+    @keyframes wave { 0%, 100% { transform: scaleY(0.55); } 50% { transform: scaleY(1.15); } }
+    .border-glow { fill: none; stroke: url(#neon-tri); stroke-width: 1.5; rx: 14; animation: pulse 3.8s ease-in-out infinite 2.7s; }
+    .title { font-family: 'Segoe UI', sans-serif; font-size: 14.5px; font-weight: 700; fill: #F8FAFC; }
+    .sub { font-family: 'Segoe UI', monospace; font-size: 10px; font-weight: 700; fill: #00F5D4; letter-spacing: 1.2px; }
+    .desc { font-family: 'Segoe UI', sans-serif; font-size: 11px; fill: #CBD5E1; }
+    .pill-bg { fill: #1E1B4B; stroke: #4C1D95; stroke-width: 1; rx: 6; }
+    .pill-txt { font-family: monospace; font-size: 9.5px; font-weight: 600; fill: #38BDF8; text-anchor: middle; }
+    .bar1 { transform-origin: 15px 23px; animation: wave 1.4s ease-in-out infinite; }
+    .bar2 { transform-origin: 23px 23px; animation: wave 1.4s ease-in-out infinite 0.3s; }
+    .bar3 { transform-origin: 31px 23px; animation: wave 1.4s ease-in-out infinite 0.6s; }
+  </style>
+
+  <rect width="400" height="215" rx="14" fill="url(#bg)" />
+  <rect width="400" height="215" rx="14" fill="url(#iso-grid)" />
+  <g transform="translate(290, 72)" opacity="0.22">
+    <polygon points="35,0 70,20 70,60 35,80 0,60 0,20" fill="none" stroke="#EC4899" stroke-width="1.2" />
+    <polyline points="0,20 35,40 70,20" fill="none" stroke="#38BDF8" stroke-width="1.2" />
+    <line x1="35" y1="40" x2="35" y2="80" stroke="#00F5D4" stroke-width="1.2" />
+  </g>
+  <rect x="1" y="1" width="398" height="213" class="border-glow" />
+
+  <text x="20" y="26" class="sub">// EVENT-DRIVEN WEBSOCKETS &amp; AUDIO</text>
+  <text x="20" y="47" class="title">Discord Automation &amp; Voice Bot</text>
+
+  <g transform="translate(334, 16)">
+    <rect width="46" height="46" rx="10" fill="#1E1B4B" stroke="url(#neon-tri)" stroke-width="1.2" />
+    <rect x="13" y="14" width="4" height="18" rx="2" fill="#38BDF8" class="bar1" />
+    <rect x="21" y="10" width="4" height="26" rx="2" fill="#00F5D4" class="bar2" />
+    <rect x="29" y="15" width="4" height="16" rx="2" fill="#EC4899" class="bar3" />
+  </g>
+
+  <text x="20" y="74" class="desc">Asynchronous event-driven bot delivering auditable moderation</text>
+  <text x="20" y="90" class="desc">and activity logging alongside low-latency URL-based voice</text>
+  <text x="20" y="106" class="desc">channel audio streaming over persistent WebSockets.</text>
+
+  <line x1="20" y1="124" x2="380" y2="124" stroke="#4C1D95" stroke-width="1.2" />
+
+  <g transform="translate(20, 138)">
+    <rect x="0" y="0" width="60" height="22" class="pill-bg" /><text x="30" y="14" class="pill-txt">Python</text>
+    <rect x="68" y="0" width="84" height="22" class="pill-bg" /><text x="110" y="14" class="pill-txt">Discord API</text>
+    <rect x="160" y="0" width="78" height="22" class="pill-bg" /><text x="199" y="14" class="pill-txt" fill="#EC4899">WebSockets</text>
+    <rect x="246" y="0" width="62" height="22" class="pill-bg" /><text x="277" y="14" class="pill-txt" fill="#00F5D4">Asyncio</text>
+
+    <rect x="0" y="30" width="94" height="22" class="pill-bg" /><text x="47" y="44" class="pill-txt">Voice Stream</text>
+    <rect x="102" y="30" width="82" height="22" class="pill-bg" /><text x="143" y="44" class="pill-txt">Audit Logs</text>
+    <text x="360" y="45" font-family="monospace" font-size="11" font-weight="700" fill="#00F5D4" text-anchor="end">REPO ↗</text>
+  </g>
+</svg>
