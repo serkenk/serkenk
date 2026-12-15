@@ -71,34 +71,22 @@
 ### 🚀 Featured Software Systems
 
 <div align="center">
+  <img src="./assets/featured-projects.svg?v=1" width="100%" alt="Featured Software Systems" />
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/serkenk/sqlalchemy-orm-core">
-        <img src="./assets/project-rag.svg?v=1" width="100%" alt="Notes & Auth API + Hybrid RAG" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/serkenk">
-        <img src="./assets/project-cv.svg?v=1" width="100%" alt="Modular Computer Vision Framework" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/serkenk/phonetic-transliteration-tr-gr">
-        <img src="./assets/project-phonetic.svg?v=1" width="100%" alt="Phonetic Transliterator (TR ⇄ Greek)" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/serkenk/discord-moderator-bot">
-        <img src="./assets/project-bot.svg?v=1" width="100%" alt="Discord Automation & Voice Bot" />
-      </a>
-    </td>
-  </tr>
-</table>
+  <br/><br/>
 
+  <a href="https://github.com/serkenk/sqlalchemy-orm-core">
+    <img src="https://img.shields.io/badge/🧠_Hybrid_RAG_API-1E1B4B?style=for-the-badge&logo=github&logoColor=00F5D4" alt="Notes & Auth API + Hybrid RAG" />
+  </a>
+  <a href="https://github.com/serkenk">
+    <img src="https://img.shields.io/badge/👁️_Modular_CV_Engine-1E1B4B?style=for-the-badge&logo=github&logoColor=EC4899" alt="Modular Computer Vision Engine" />
+  </a>
+  <a href="https://github.com/serkenk/phonetic-transliteration-tr-gr">
+    <img src="https://img.shields.io/badge/🔤_Phonetic_TR⇄GR-1E1B4B?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Phonetic Transliterator" />
+  </a>
+  <a href="https://github.com/serkenk/discord-moderator-bot">
+    <img src="https://img.shields.io/badge/🤖_Discord_Voice_Bot-1E1B4B?style=for-the-badge&logo=github&logoColor=00F5D4" alt="Discord Automation & Voice Bot" />
+  </a>
 </div>
 
 <br/>
