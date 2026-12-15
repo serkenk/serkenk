@@ -59,54 +59,7 @@
 ### 🛠️ Tech Stack
 
 <div align="center">
-
-<table>
-  <tr>
-    <th width="50%">⚡ Core Languages & Web</th>
-    <th width="50%">🗄️ Backend, Databases & Messaging</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" />
-      <img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-      <img src="https://img.shields.io/badge/SQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=00F5D4" />
-      <img src="https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" />
-      <img src="https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css3&logoColor=2563EB" />
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=009688" />
-      <img src="https://img.shields.io/badge/SQLAlchemy_2.0-0F172A?style=for-the-badge&logo=sqlalchemy&logoColor=D71F00" />
-      <img src="https://img.shields.io/badge/PostgreSQL_17-0F172A?style=for-the-badge&logo=postgresql&logoColor=3B82F6" />
-      <img src="https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=10B981" />
-      <img src="https://img.shields.io/badge/Redis-0F172A?style=for-the-badge&logo=redis&logoColor=EF4444" />
-      <img src="https://img.shields.io/badge/MQTT-0F172A?style=for-the-badge&logo=mqtt&logoColor=A855F7" />
-      <img src="https://img.shields.io/badge/WebSockets-0F172A?style=for-the-badge&logo=socketdotio&logoColor=EC4899" />
-    </td>
-  </tr>
-  <tr>
-    <th>🧠 AI, Computer Vision & Vector Search</th>
-    <th>🐳 DevOps, Embedded & 3D Tools</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/YOLOv8-0F172A?style=for-the-badge&logo=yolo&logoColor=00F5D4" />
-      <img src="https://img.shields.io/badge/OpenCV-0F172A?style=for-the-badge&logo=opencv&logoColor=6366F1" />
-      <img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=0EA5E9" />
-      <img src="https://img.shields.io/badge/Ollama-0F172A?style=for-the-badge&logo=ollama&logoColor=FFFFFF" />
-      <img src="https://img.shields.io/badge/Qdrant-0F172A?style=for-the-badge&logo=qdrant&logoColor=F43F5E" />
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=0284C7" />
-      <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F97316" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-0F172A?style=for-the-badge&logo=githubactions&logoColor=3B82F6" />
-      <img src="https://img.shields.io/badge/Raspberry_Pi-0F172A?style=for-the-badge&logo=raspberrypi&logoColor=E11D48" />
-      <img src="https://img.shields.io/badge/Blender-0F172A?style=for-the-badge&logo=blender&logoColor=F5792A" />
-      <img src="https://img.shields.io/badge/Godot-0F172A?style=for-the-badge&logo=godotengine&logoColor=38BDF8" />
-      <img src="https://img.shields.io/badge/Unity-0F172A?style=for-the-badge&logo=unity&logoColor=FFFFFF" />
-    </td>
-  </tr>
-</table>
-
+  <img src="./assets/tech-stack.svg?v=3" width="100%" alt="Technology Stack - Core Languages, Backend, AI, Computer Vision & 3D" />
 </div>
 
 <br/>
@@ -117,12 +70,36 @@
 
 ### 🚀 Featured Software Systems
 
-| Project | Description | Stack |
-|---|---|---|
-| 🧠 **[Notes & Auth API + Hybrid RAG](https://github.com/serkenk/sqlalchemy-orm-core)** | Asynchronous REST API featuring PyJWT authentication, Redis caching, Qdrant dense/sparse vector storage, Ollama local LLM/embedding pipelines, and Reciprocal Rank Fusion (RRF) hybrid search. | `FastAPI` `SQLAlchemy 2.0` `PostgreSQL` `Qdrant` `Ollama` |
-| 👁️ **[Modular Computer Vision Framework](https://github.com/serkenk)** | Plugin-based CV architecture separating core infrastructure from domain logic; optimized YOLOv8 inference latency, persistent face recognition (90%+ accuracy), event-triggered blackbox video buffering, and MQTT JSON telemetry. | `Python` `YOLOv8` `OpenCV` `MQTT` `Multithreading` |
-| 🔤 **[Phonetic Transliterator (TR ⇄ Greek)](https://github.com/serkenk/phonetic-transliteration-tr-gr)** | Rule-based bidirectional contextual phonetic transliteration engine between Turkish and Greek alphabets with real-time conversion and custom dark-mode desktop GUI. | `Python` `Regex` `Tkinter` |
-| 🤖 **[Discord Automation & Voice Bot](https://github.com/serkenk/discord-moderator-bot)** | Event-driven asynchronous bot providing auditable moderation/activity logging and real-time URL-based voice channel audio streaming over WebSockets. | `Python` `Discord API` `WebSockets` `Asyncio` |
+<div align="center">
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/serkenk/sqlalchemy-orm-core">
+        <img src="./assets/project-rag.svg?v=1" width="100%" alt="Notes & Auth API + Hybrid RAG" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/serkenk">
+        <img src="./assets/project-cv.svg?v=1" width="100%" alt="Modular Computer Vision Framework" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/serkenk/phonetic-transliteration-tr-gr">
+        <img src="./assets/project-phonetic.svg?v=1" width="100%" alt="Phonetic Transliterator (TR ⇄ Greek)" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/serkenk/discord-moderator-bot">
+        <img src="./assets/project-bot.svg?v=1" width="100%" alt="Discord Automation & Voice Bot" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 <br/>
 
