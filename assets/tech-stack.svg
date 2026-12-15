@@ -1,77 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 505" width="100%" height="100%">
   <defs>
+    
     <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090D16" />
-      <stop offset="50%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#090D16" />
+      <stop offset="0%" stop-color="#090B14" />
+      <stop offset="50%" stop-color="#14112E" />
+      <stop offset="100%" stop-color="#0B1324" />
     </linearGradient>
 
-    <linearGradient id="card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.88" />
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.96" />
+    
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.92" />
     </linearGradient>
 
-    <linearGradient id="cyan-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+    
+    <linearGradient id="neon-tri" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#00F5D4" />
-      <stop offset="100%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
     </linearGradient>
 
     <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="2.4" result="blur" />
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
       <feComposite in="SourceGraphic" in2="blur" operator="over" />
     </filter>
 
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.5" />
+    
+    <pattern id="iso-grid" width="40" height="23.09" patternUnits="userSpaceOnUse">
+      <path d="M 0 11.54 L 20 0 L 40 11.54 L 20 23.09 Z" fill="none" stroke="#8B5CF6" stroke-width="0.5" stroke-opacity="0.22" />
     </pattern>
   </defs>
 
   <style>
     @keyframes borderPulse {
-      0%, 100% {
-        stroke-opacity: 0.25;
-        stroke-width: 1;
-      }
-      50% {
-        stroke-opacity: 0.85;
-        stroke-width: 1.4;
-      }
+      0%, 100% { stroke-opacity: 0.35; stroke-width: 1.1; }
+      50% { stroke-opacity: 0.95; stroke-width: 1.5; }
     }
-
-    @keyframes bracketGlow {
-      0%, 100% {
-        stroke-opacity: 0.45;
-      }
-      50% {
-        stroke-opacity: 1;
-      }
+    @keyframes wireFloat {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(4deg); }
     }
-
     @keyframes iconFloat {
-      0%, 100% {
-        transform: translate(31px, 12px);
-      }
-      50% {
-        transform: translate(31px, 10.2px);
-      }
+      0%, 100% { transform: translate(31px, 12px); }
+      50% { transform: translate(31px, 10px); }
     }
-
     @keyframes corePulse {
-      0%, 100% {
-        opacity: 0.7;
-      }
-      50% {
-        opacity: 1;
-      }
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
     }
-
     @keyframes cursorBlink {
-      0%, 49% {
-        opacity: 1;
-      }
-      50%, 100% {
-        opacity: 0;
-      }
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
     }
 
     .title {
@@ -81,98 +60,90 @@
       fill: #00F5D4;
       letter-spacing: 2px;
     }
-
-    .cursor {
-      fill: #00F5D4;
-      animation: cursorBlink 1.2s infinite;
-    }
-
+    .cursor { fill: #EC4899; animation: cursorBlink 1.2s infinite; }
     .label {
       font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
       font-size: 10px;
       font-weight: 600;
-      fill: #CBD5E1;
+      fill: #E2E8F0;
       text-anchor: middle;
     }
-
     .card {
       fill: url(#card-grad);
-      stroke: #1E293B;
-      stroke-width: 1.5;
+      stroke: #2E1065;
+      stroke-width: 1.4;
       rx: 13;
       ry: 13;
     }
-
     .card-accent {
       fill: none;
-      stroke: url(#cyan-accent);
+      stroke: url(#neon-tri);
       rx: 13;
       ry: 13;
       animation: borderPulse 4.2s ease-in-out infinite;
     }
-
     .delay-1 { animation-delay: 0s; }
     .delay-2 { animation-delay: 1.05s; }
     .delay-3 { animation-delay: 2.1s; }
     .delay-4 { animation-delay: 3.15s; }
 
-    .corner-bracket {
+    .wireframe-geo {
       fill: none;
-      stroke: #00F5D4;
-      stroke-width: 2;
-      filter: url(#glow);
-      animation: bracketGlow 3.2s ease-in-out infinite;
+      stroke-width: 1.2;
+      stroke-opacity: 0.32;
+      animation: wireFloat 7s ease-in-out infinite;
     }
-
-    .icon-wrap {
-      animation: iconFloat 3.6s ease-in-out infinite;
-    }
-
-    .pulse-node {
-      animation: corePulse 2.4s ease-in-out infinite;
-    }
+    .icon-wrap { animation: iconFloat 3.6s ease-in-out infinite; }
+    .pulse-node { animation: corePulse 2.4s ease-in-out infinite; }
   </style>
 
   
-  <rect width="820" height="505" rx="16" fill="url(#bg-grad)" stroke="#1E293B" stroke-width="1.5" />
-  <rect width="820" height="505" rx="16" fill="url(#grid)" />
+  <rect width="820" height="505" rx="16" fill="url(#bg-grad)" stroke="url(#neon-tri)" stroke-width="1.5" stroke-opacity="0.6" />
+  <rect width="820" height="505" rx="16" fill="url(#iso-grid)" />
 
   
-  <path d="M 16 28 L 16 16 L 28 16" class="corner-bracket" />
-  <path d="M 804 28 L 804 16 L 792 16" class="corner-bracket" />
-  <path d="M 16 477 L 16 489 L 28 489" class="corner-bracket" />
-  <path d="M 804 477 L 804 489 L 792 489" class="corner-bracket" />
+  <g class="wireframe-geo" transform="translate(70, 55)">
+    <polygon points="35,0 70,20 70,60 35,80 0,60 0,20" stroke="#00F5D4" />
+    <polyline points="0,20 35,40 70,20" stroke="#EC4899" />
+    <line x1="35" y1="40" x2="35" y2="80" stroke="#8B5CF6" />
+  </g>
+  <g class="wireframe-geo" style="animation-delay: -3.5s;" transform="translate(685, 255)">
+    <polygon points="40,0 80,23 80,69 40,92 0,69 0,23" stroke="#EC4899" />
+    <polyline points="0,23 40,46 80,23" stroke="#00F5D4" />
+    <line x1="40" y1="46" x2="40" y2="92" stroke="#38BDF8" />
+  </g>
 
   
+  <path d="M 16 28 L 16 16 L 28 16" fill="none" stroke="#00F5D4" stroke-width="2" filter="url(#glow)" />
+  <path d="M 804 28 L 804 16 L 792 16" fill="none" stroke="#EC4899" stroke-width="2" filter="url(#glow)" />
+  <path d="M 16 477 L 16 489 L 28 489" fill="none" stroke="#8B5CF6" stroke-width="2" filter="url(#glow)" />
+  <path d="M 804 477 L 804 489 L 792 489" fill="none" stroke="#00F5D4" stroke-width="2" filter="url(#glow)" />
 
   
   <text x="31" y="26" class="title">// CORE LANGUAGES &amp; WEB <tspan class="cursor">_</tspan></text>
 
-  
   <g transform="translate(141, 36)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-1" />
     <g class="icon-wrap delay-1">
       <path d="M18 2 C10 2 10 6 10 6 L10 11 L18 11 L18 13 L7 13 C7 13 2 12.5 2 20 C2 27.5 6.5 27 6.5 27 L9 27 L9 23 C9 23 8.8 18 14 18 L21 18 C21 18 25 18 25 14 L25 6 C25 6 25.5 2 18 2 Z" fill="#38BDF8" />
-      <circle cx="14" cy="6.5" r="1.4" fill="#0F172A" />
+      <circle cx="14" cy="6.5" r="1.4" fill="#090B14" />
       <path d="M18 34 C26 34 26 30 26 30 L26 25 L18 25 L18 23 L29 23 C29 23 34 23.5 34 16 C34 8.5 29.5 9 29.5 9 L27 9 L27 13 C27 13 27.2 18 22 18 L15 18 C15 18 11 18 11 22 L11 30 C11 30 10.5 34 18 34 Z" fill="#FACC15" />
-      <circle cx="22" cy="29.5" r="1.4" fill="#0F172A" />
+      <circle cx="22" cy="29.5" r="1.4" fill="#090B14" />
     </g>
     <text x="49" y="69" class="label">Python</text>
   </g>
 
-  
   <g transform="translate(251, 36)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-2" />
     <g class="icon-wrap delay-2">
       <rect x="4" y="4" width="28" height="28" rx="5" fill="#FACC15" />
-      <text x="19" y="26" font-family="monospace" font-weight="900" font-size="14" fill="#0F172A" text-anchor="middle">JS</text>
+      <text x="19" y="26" font-family="monospace" font-weight="900" font-size="14" fill="#090B14" text-anchor="middle">JS</text>
     </g>
     <text x="49" y="69" class="label">JavaScript</text>
   </g>
 
-  
   <g transform="translate(361, 36)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-3" />
@@ -184,7 +155,6 @@
     <text x="49" y="69" class="label">SQL</text>
   </g>
 
-  
   <g transform="translate(471, 36)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-4" />
@@ -195,7 +165,6 @@
     <text x="49" y="69" class="label">HTML5</text>
   </g>
 
-  
   <g transform="translate(581, 36)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-1" />
@@ -209,7 +178,6 @@
   
   <text x="31" y="146" class="title">// BACKEND, DATABASES &amp; REAL-TIME MESSAGING <tspan class="cursor">_</tspan></text>
 
-  
   <g transform="translate(31, 156)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-2" />
@@ -220,19 +188,17 @@
     <text x="49" y="69" class="label">FastAPI</text>
   </g>
 
-  
   <g transform="translate(141, 156)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-3" />
     <g class="icon-wrap delay-3">
-      <ellipse cx="18" cy="9" rx="12" ry="4.5" fill="none" stroke="#F43F5E" stroke-width="2" />
-      <path d="M6 9 L6 18 C6 20.5 11.4 22.5 18 22.5 C24.6 22.5 30 20.5 30 18 L30 9" fill="none" stroke="#F43F5E" stroke-width="2" />
+      <ellipse cx="18" cy="9" rx="12" ry="4.5" fill="none" stroke="#EC4899" stroke-width="2" />
+      <path d="M6 9 L6 18 C6 20.5 11.4 22.5 18 22.5 C24.6 22.5 30 20.5 30 18 L30 9" fill="none" stroke="#EC4899" stroke-width="2" />
       <path d="M6 18 L6 27 C6 29.5 11.4 31.5 18 31.5 C24.6 31.5 30 29.5 30 27 L30 18" fill="none" stroke="#00F5D4" stroke-width="2" class="pulse-node" />
     </g>
     <text x="49" y="69" class="label">SQLAlchemy 2.0</text>
   </g>
 
-  
   <g transform="translate(251, 156)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-4" />
@@ -245,7 +211,6 @@
     <text x="49" y="69" class="label">PostgreSQL 17</text>
   </g>
 
-  
   <g transform="translate(361, 156)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-1" />
@@ -256,7 +221,6 @@
     <text x="49" y="69" class="label">MongoDB</text>
   </g>
 
-  
   <g transform="translate(471, 156)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-2" />
@@ -268,20 +232,18 @@
     <text x="49" y="69" class="label">Redis</text>
   </g>
 
-  
   <g transform="translate(581, 156)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-3" />
     <g class="icon-wrap delay-3">
-      <rect x="4" y="4" width="28" height="28" rx="6" fill="#A855F7" fill-opacity="0.2" stroke="#A855F7" stroke-width="2" />
+      <rect x="4" y="4" width="28" height="28" rx="6" fill="#A855F7" fill-opacity="0.25" stroke="#A855F7" stroke-width="2" />
       <circle cx="11" cy="25" r="2.5" fill="#00F5D4" class="pulse-node" />
       <path d="M11 18 A7 7 0 0 1 18 25" fill="none" stroke="#00F5D4" stroke-width="2" stroke-linecap="round" class="pulse-node" />
-      <path d="M11 11 A14 14 0 0 1 25 25" fill="none" stroke="#C084FC" stroke-width="2" stroke-linecap="round" />
+      <path d="M11 11 A14 14 0 0 1 25 25" fill="none" stroke="#EC4899" stroke-width="2" stroke-linecap="round" />
     </g>
     <text x="49" y="69" class="label">MQTT</text>
   </g>
 
-  
   <g transform="translate(691, 156)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-4" />
@@ -296,63 +258,58 @@
   
   <text x="31" y="266" class="title">// AI, COMPUTER VISION &amp; VECTOR SEARCH <tspan class="cursor">_</tspan></text>
 
-  
   <g transform="translate(141, 276)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-3" />
     <g class="icon-wrap delay-3">
       <path d="M5 11 L5 5 L11 5 M25 5 L31 5 L31 11 M31 25 L31 31 L25 31 M11 31 L5 31 L5 25" fill="none" stroke="#00F5D4" stroke-width="2.2" stroke-linecap="round" />
-      <rect x="10" y="10" width="16" height="16" rx="2" fill="#00F5D4" fill-opacity="0.18" stroke="#38BDF8" stroke-width="1.5" />
+      <rect x="10" y="10" width="16" height="16" rx="2" fill="#8B5CF6" fill-opacity="0.25" stroke="#EC4899" stroke-width="1.5" />
       <circle cx="18" cy="18" r="3" fill="#00F5D4" filter="url(#glow)" class="pulse-node" />
     </g>
     <text x="49" y="69" class="label">YOLOv8</text>
   </g>
 
-  
   <g transform="translate(251, 276)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-4" />
     <g class="icon-wrap delay-4">
-      <circle cx="18" cy="9" r="5" fill="none" stroke="#EF4444" stroke-width="2.5" />
-      <circle cx="10" cy="24" r="5" fill="none" stroke="#22C55E" stroke-width="2.5" />
-      <circle cx="26" cy="24" r="5" fill="none" stroke="#3B82F6" stroke-width="2.5" />
+      <circle cx="18" cy="9" r="5" fill="none" stroke="#EC4899" stroke-width="2.5" />
+      <circle cx="10" cy="24" r="5" fill="none" stroke="#00F5D4" stroke-width="2.5" />
+      <circle cx="26" cy="24" r="5" fill="none" stroke="#8B5CF6" stroke-width="2.5" />
     </g>
     <text x="49" y="69" class="label">OpenCV</text>
   </g>
 
-  
   <g transform="translate(361, 276)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-1" />
     <g class="icon-wrap delay-1">
       <polygon points="18,4 30,11 18,18 6,11" fill="#38BDF8" fill-opacity="0.85" />
-      <polygon points="6,11 18,18 18,32 6,25" fill="#0284C7" />
-      <polygon points="30,11 18,18 18,32 30,25" fill="#00F5D4" fill-opacity="0.7" class="pulse-node" />
+      <polygon points="6,11 18,18 18,32 6,25" fill="#8B5CF6" />
+      <polygon points="30,11 18,18 18,32 30,25" fill="#00F5D4" fill-opacity="0.75" class="pulse-node" />
     </g>
     <text x="49" y="69" class="label">NumPy</text>
   </g>
 
-  
   <g transform="translate(471, 276)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-2" />
     <g class="icon-wrap delay-2">
       <path d="M12 6 L12 13 C9 15 8 19 8 23 L8 30 L28 30 L28 23 C28 19 27 15 24 13 L24 6 L20 11 L16 11 Z" fill="none" stroke="#F8FAFC" stroke-width="2" stroke-linejoin="round" />
       <circle cx="14.5" cy="18" r="1.5" fill="#00F5D4" class="pulse-node" />
-      <circle cx="21.5" cy="18" r="1.5" fill="#00F5D4" class="pulse-node" />
+      <circle cx="21.5" cy="18" r="1.5" fill="#EC4899" class="pulse-node" />
       <path d="M16 23 L20 23" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" />
     </g>
     <text x="49" y="69" class="label">Ollama</text>
   </g>
 
-  
   <g transform="translate(581, 276)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-3" />
     <g class="icon-wrap delay-3">
-      <polygon points="18,4 30,11 30,25 18,32 6,25 6,11" fill="#F43F5E" fill-opacity="0.2" stroke="#F43F5E" stroke-width="2" />
+      <polygon points="18,4 30,11 30,25 18,32 6,25 6,11" fill="#EC4899" fill-opacity="0.22" stroke="#EC4899" stroke-width="2" />
       <polygon points="18,10 24,14 24,22 18,26 12,22 12,14" fill="none" stroke="#00F5D4" stroke-width="1.8" class="pulse-node" />
-      <line x1="22" y1="22" x2="29" y2="29" stroke="#F43F5E" stroke-width="2.5" stroke-linecap="round" />
+      <line x1="22" y1="22" x2="29" y2="29" stroke="#EC4899" stroke-width="2.5" stroke-linecap="round" />
     </g>
     <text x="49" y="69" class="label">Qdrant</text>
   </g>
@@ -360,7 +317,6 @@
   
   <text x="31" y="386" class="title">// DEVOPS, EMBEDDED &amp; 3D / DESIGN TOOLS <tspan class="cursor">_</tspan></text>
 
-  
   <g transform="translate(31, 396)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-4" />
@@ -376,7 +332,6 @@
     <text x="49" y="69" class="label">Docker</text>
   </g>
 
-  
   <g transform="translate(141, 396)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-1" />
@@ -385,32 +340,30 @@
       <line x1="14" y1="10" x2="22" y2="18" stroke="#F97316" stroke-width="2" />
       <line x1="18" y1="14" x2="18" y2="24" stroke="#F97316" stroke-width="2" />
       <circle cx="18" cy="14" r="2.2" fill="#00F5D4" class="pulse-node" />
-      <circle cx="22" cy="18" r="2.2" fill="#00F5D4" class="pulse-node" />
+      <circle cx="22" cy="18" r="2.2" fill="#EC4899" class="pulse-node" />
       <circle cx="18" cy="24" r="2.2" fill="#00F5D4" class="pulse-node" />
     </g>
     <text x="49" y="69" class="label">Git</text>
   </g>
 
-  
   <g transform="translate(251, 396)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-2" />
     <g class="icon-wrap delay-2">
-      <circle cx="10" cy="10" r="3.5" fill="none" stroke="#3B82F6" stroke-width="2" />
+      <circle cx="10" cy="10" r="3.5" fill="none" stroke="#8B5CF6" stroke-width="2" />
       <circle cx="26" cy="18" r="3.5" fill="none" stroke="#00F5D4" stroke-width="2" class="pulse-node" />
-      <circle cx="10" cy="26" r="3.5" fill="none" stroke="#3B82F6" stroke-width="2" />
+      <circle cx="10" cy="26" r="3.5" fill="none" stroke="#EC4899" stroke-width="2" />
       <path d="M13.5 10 L18 10 L18 18 L22.5 18 M13.5 26 L18 26 L18 18" fill="none" stroke="#60A5FA" stroke-width="2" />
     </g>
     <text x="49" y="69" class="label">GitHub Actions</text>
   </g>
 
-  
   <g transform="translate(361, 396)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-3" />
     <g class="icon-wrap delay-3">
-      <path d="M13 8 C13 5 17 5 18 8 C19 5 23 5 23 8" fill="none" stroke="#22C55E" stroke-width="2" stroke-linecap="round" />
-      <circle cx="18" cy="20" r="10" fill="#E11D48" fill-opacity="0.25" stroke="#E11D48" stroke-width="2" />
+      <path d="M13 8 C13 5 17 5 18 8 C19 5 23 5 23 8" fill="none" stroke="#00F5D4" stroke-width="2" stroke-linecap="round" />
+      <circle cx="18" cy="20" r="10" fill="#EC4899" fill-opacity="0.25" stroke="#EC4899" stroke-width="2" />
       <circle cx="15" cy="18" r="1.8" fill="#F43F5E" />
       <circle cx="21" cy="18" r="1.8" fill="#F43F5E" />
       <circle cx="18" cy="23" r="1.8" fill="#00F5D4" class="pulse-node" />
@@ -418,7 +371,6 @@
     <text x="49" y="69" class="label">Raspberry Pi</text>
   </g>
 
-  
   <g transform="translate(471, 396)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-4" />
@@ -432,7 +384,6 @@
     <text x="49" y="69" class="label">Blender</text>
   </g>
 
-  
   <g transform="translate(581, 396)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-1" />
@@ -445,15 +396,14 @@
     <text x="49" y="69" class="label">Godot</text>
   </g>
 
-  
   <g transform="translate(691, 396)">
     <rect width="98" height="82" class="card" />
     <rect width="98" height="82" class="card-accent delay-2" />
     <g class="icon-wrap delay-2">
       <polygon points="18,5 30,12 30,25 18,32 6,25 6,12" fill="none" stroke="#E2E8F0" stroke-width="2" />
       <line x1="18" y1="5" x2="18" y2="18" stroke="#00F5D4" stroke-width="2" class="pulse-node" />
-      <line x1="30" y1="12" x2="18" y2="18" stroke="#E2E8F0" stroke-width="2" />
-      <line x1="6" y1="12" x2="18" y2="18" stroke="#E2E8F0" stroke-width="2" />
+      <line x1="30" y1="12" x2="18" y2="18" stroke="#EC4899" stroke-width="2" />
+      <line x1="6" y1="12" x2="18" y2="18" stroke="#8B5CF6" stroke-width="2" />
       <line x1="18" y1="18" x2="18" y2="32" stroke="#E2E8F0" stroke-width="2" />
     </g>
     <text x="49" y="69" class="label">Unity</text>
