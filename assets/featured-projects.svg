@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B14" />
+      <stop offset="50%" stop-color="#14112E" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.94" />
+    </linearGradient>
+
+    <linearGradient id="neon-tri" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <pattern id="iso-grid" width="36" height="20.78" patternUnits="userSpaceOnUse">
+      <path d="M 0 10.39 L 18 0 L 36 10.39 L 18 20.78 Z" fill="none" stroke="#8B5CF6" stroke-width="0.55" stroke-opacity="0.22" />
+    </pattern>
+  </defs>
+
+  <style>
+    @keyframes borderPulse {
+      0%, 100% { stroke-opacity: 0.4; stroke-width: 1.2; }
+      50% { stroke-opacity: 0.95; stroke-width: 1.6; }
+    }
+    @keyframes scan {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(18px); }
+    }
+    @keyframes wave {
+      0%, 100% { transform: scaleY(0.55); }
+      50% { transform: scaleY(1.15); }
+    }
+    @keyframes nodeBlink {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+
+    .card {
+      fill: url(#card-grad);
+      stroke: #2E1065;
+      stroke-width: 1.4;
+      rx: 14;
+    }
+    .card-accent {
+      fill: none;
+      stroke: url(#neon-tri);
+      rx: 14;
+      animation: borderPulse 4s ease-in-out infinite;
+    }
+    .d1 { animation-delay: 0s; }
+    .d2 { animation-delay: 1s; }
+    .d3 { animation-delay: 2s; }
+    .d4 { animation-delay: 3s; }
+
+    .sub {
+      font-family: 'Segoe UI', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      fill: #00F5D4;
+      letter-spacing: 1.4px;
+    }
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      fill: #F8FAFC;
+    }
+    .desc {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11px;
+      fill: #CBD5E1;
+    }
+    .pill-bg {
+      fill: #1E1B4B;
+      stroke: #4C1D95;
+      stroke-width: 1;
+      rx: 6;
+    }
+    .pill-txt {
+      font-family: monospace;
+      font-size: 9.5px;
+      font-weight: 600;
+      fill: #38BDF8;
+      text-anchor: middle;
+    }
+    .repo-tag {
+      font-family: monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      fill: #00F5D4;
+      text-anchor: end;
+    }
+    .scan-line { animation: scan 2.6s ease-in-out infinite; }
+    .node { animation: nodeBlink 2.4s ease-in-out infinite; }
+    .bar1 { transform-origin: 14px 22px; animation: wave 1.4s ease-in-out infinite; }
+    .bar2 { transform-origin: 22px 22px; animation: wave 1.4s ease-in-out infinite 0.3s; }
+    .bar3 { transform-origin: 30px 22px; animation: wave 1.4s ease-in-out infinite 0.6s; }
+  </style>
+
+  
+  <rect width="820" height="460" rx="16" fill="url(#bg-grad)" stroke="url(#neon-tri)" stroke-width="1.5" stroke-opacity="0.6" />
+  <rect width="820" height="460" rx="16" fill="url(#iso-grid)" />
+
+  
+  <path d="M 16 28 L 16 16 L 28 16" fill="none" stroke="#00F5D4" stroke-width="2" filter="url(#glow)" />
+  <path d="M 804 28 L 804 16 L 792 16" fill="none" stroke="#EC4899" stroke-width="2" filter="url(#glow)" />
+  <path d="M 16 432 L 16 444 L 28 444" fill="none" stroke="#8B5CF6" stroke-width="2" filter="url(#glow)" />
+  <path d="M 804 432 L 804 444 L 792 444" fill="none" stroke="#00F5D4" stroke-width="2" filter="url(#glow)" />
+
+  
+  <g transform="translate(24, 24)">
+    <rect width="378" height="198" class="card" />
+    <rect width="378" height="198" class="card-accent d1" />
+
+    <text x="18" y="24" class="sub">// ASYNC REST &amp; HYBRID VECTOR RAG</text>
+    <text x="18" y="45" class="title">Notes &amp; Auth API + Hybrid RAG</text>
+
+    <g transform="translate(316, 14)">
+      <rect width="44" height="44" rx="10" fill="#1E1B4B" stroke="url(#neon-tri)" stroke-width="1.2" />
+      <polygon points="22,7 35,14 35,30 22,37 9,30 9,14" fill="none" stroke="#8B5CF6" stroke-width="1.6" />
+      <circle cx="22" cy="22" r="4" fill="#00F5D4" class="node" />
+      <line x1="22" y1="7" x2="22" y2="18" stroke="#00F5D4" stroke-width="1.4" />
+      <line x1="35" y1="30" x2="25.5" y2="24" stroke="#EC4899" stroke-width="1.4" />
+      <line x1="9" y1="30" x2="18.5" y2="24" stroke="#38BDF8" stroke-width="1.4" />
+    </g>
+
+    <text x="18" y="70" class="desc">High-concurrency FastAPI architecture with PyJWT auth,</text>
+    <text x="18" y="86" class="desc">Redis caching, Qdrant dense/sparse vector storage, Ollama</text>
+    <text x="18" y="102" class="desc">local LLMs, and Reciprocal Rank Fusion (RRF) search.</text>
+
+    <line x1="18" y1="118" x2="360" y2="118" stroke="#4C1D95" stroke-width="1" />
+
+    <g transform="translate(18, 130)">
+      <rect x="0" y="0" width="62" height="21" class="pill-bg" /><text x="31" y="14" class="pill-txt">FastAPI</text>
+      <rect x="69" y="0" width="92" height="21" class="pill-bg" /><text x="115" y="14" class="pill-txt">SQLAlchemy 2.0</text>
+      <rect x="168" y="0" width="84" height="21" class="pill-bg" /><text x="210" y="14" class="pill-txt">PostgreSQL 17</text>
+      <rect x="259" y="0" width="52" height="21" class="pill-bg" /><text x="285" y="14" class="pill-txt">Redis</text>
+
+      <rect x="0" y="28" width="58" height="21" class="pill-bg" /><text x="29" y="42" class="pill-txt" fill="#00F5D4">Qdrant</text>
+      <rect x="65" y="28" width="58" height="21" class="pill-bg" /><text x="94" y="42" class="pill-txt" fill="#EC4899">Ollama</text>
+      <rect x="130" y="28" width="94" height="21" class="pill-bg" /><text x="177" y="42" class="pill-txt">RRF Hybrid RAG</text>
+      <text x="342" y="42" class="repo-tag">sqlalchemy-orm-core</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(418, 24)">
+    <rect width="378" height="198" class="card" />
+    <rect width="378" height="198" class="card-accent d2" />
+
+    <text x="18" y="24" class="sub">// REAL-TIME INFERENCE &amp; TELEMETRY</text>
+    <text x="18" y="45" class="title">Modular Computer Vision Engine</text>
+
+    <g transform="translate(316, 14)">
+      <rect width="44" height="44" rx="10" fill="#1E1B4B" stroke="url(#neon-tri)" stroke-width="1.2" />
+      <path d="M10 16 L10 10 L16 10 M28 10 L34 10 L34 16 M34 28 L34 34 L28 34 M16 34 L10 34 L10 28" fill="none" stroke="#00F5D4" stroke-width="2" stroke-linecap="round" />
+      <line x1="12" y1="13" x2="32" y2="13" stroke="#EC4899" stroke-width="2" class="scan-line" />
+    </g>
+
+    <text x="18" y="70" class="desc">Plugin-based CV architecture separating core infrastructure</text>
+    <text x="18" y="86" class="desc">from domain logic: optimized YOLOv8 inference, 90%+ face</text>
+    <text x="18" y="102" class="desc">recognition, blackbox video buffering, and MQTT telemetry.</text>
+
+    <line x1="18" y1="118" x2="360" y2="118" stroke="#4C1D95" stroke-width="1" />
+
+    <g transform="translate(18, 130)">
+      <rect x="0" y="0" width="56" height="21" class="pill-bg" /><text x="28" y="14" class="pill-txt">Python</text>
+      <rect x="63" y="0" width="58" height="21" class="pill-bg" /><text x="92" y="14" class="pill-txt" fill="#00F5D4">YOLOv8</text>
+      <rect x="128" y="0" width="58" height="21" class="pill-bg" /><text x="157" y="14" class="pill-txt">OpenCV</text>
+      <rect x="193" y="0" width="52" height="21" class="pill-bg" /><text x="219" y="14" class="pill-txt" fill="#EC4899">MQTT</text>
+
+      <rect x="0" y="28" width="94" height="21" class="pill-bg" /><text x="47" y="42" class="pill-txt">Multithreading</text>
+      <rect x="101" y="28" width="82" height="21" class="pill-bg" /><text x="142" y="42" class="pill-txt">RTSP Streams</text>
+      <text x="342" y="42" class="repo-tag">modular-cv-core</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(24, 238)">
+    <rect width="378" height="198" class="card" />
+    <rect width="378" height="198" class="card-accent d3" />
+
+    <text x="18" y="24" class="sub">// CONTEXTUAL NLP &amp; DESKTOP UTILITY</text>
+    <text x="18" y="45" class="title">Phonetic Transliterator (TR ⇄ Greek)</text>
+
+    <g transform="translate(316, 14)">
+      <rect width="44" height="44" rx="10" fill="#1E1B4B" stroke="url(#neon-tri)" stroke-width="1.2" />
+      <text x="14" y="21" font-family="sans-serif" font-weight="800" font-size="13" fill="#F8FAFC" text-anchor="middle">Ş</text>
+      <text x="30" y="35" font-family="serif" font-weight="800" font-size="15" fill="#00F5D4" text-anchor="middle">Ω</text>
+      <path d="M23 13 L32 13 M12 31 L21 31" stroke="#EC4899" stroke-width="1.6" stroke-linecap="round" />
+    </g>
+
+    <text x="18" y="70" class="desc">Rule-based bidirectional contextual phonetic engine</text>
+    <text x="18" y="86" class="desc">converting between Turkish and Greek alphabets with</text>
+    <text x="18" y="102" class="desc">real-time digraph resolution and dark-mode desktop GUI.</text>
+
+    <line x1="18" y1="118" x2="360" y2="118" stroke="#4C1D95" stroke-width="1" />
+
+    <g transform="translate(18, 130)">
+      <rect x="0" y="0" width="56" height="21" class="pill-bg" /><text x="28" y="14" class="pill-txt">Python</text>
+      <rect x="63" y="0" width="84" height="21" class="pill-bg" /><text x="105" y="14" class="pill-txt" fill="#00F5D4">Regex Engine</text>
+      <rect x="154" y="0" width="74" height="21" class="pill-bg" /><text x="191" y="14" class="pill-txt" fill="#EC4899">Tkinter UI</text>
+
+      <rect x="0" y="28" width="92" height="21" class="pill-bg" /><text x="46" y="42" class="pill-txt">Phonetic Rules</text>
+      <rect x="99" y="28" width="84" height="21" class="pill-bg" /><text x="141" y="42" class="pill-txt">Bidirectional</text>
+      <text x="342" y="42" class="repo-tag">phonetic-tr-gr</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(418, 238)">
+    <rect width="378" height="198" class="card" />
+    <rect width="378" height="198" class="card-accent d4" />
+
+    <text x="18" y="24" class="sub">// EVENT-DRIVEN WEBSOCKETS &amp; AUDIO</text>
+    <text x="18" y="45" class="title">Discord Automation &amp; Voice Bot</text>
+
+    <g transform="translate(316, 14)">
+      <rect width="44" height="44" rx="10" fill="#1E1B4B" stroke="url(#neon-tri)" stroke-width="1.2" />
+      <rect x="12" y="13" width="4" height="18" rx="2" fill="#38BDF8" class="bar1" />
+      <rect x="20" y="9" width="4" height="26" rx="2" fill="#00F5D4" class="bar2" />
+      <rect x="28" y="14" width="4" height="16" rx="2" fill="#EC4899" class="bar3" />
+    </g>
+
+    <text x="18" y="70" class="desc">Asynchronous event-driven bot delivering auditable</text>
+    <text x="18" y="86" class="desc">moderation and activity logging alongside low-latency</text>
+    <text x="18" y="102" class="desc">URL-based voice channel streaming over WebSockets.</text>
+
+    <line x1="18" y1="118" x2="360" y2="118" stroke="#4C1D95" stroke-width="1" />
+
+    <g transform="translate(18, 130)">
+      <rect x="0" y="0" width="56" height="21" class="pill-bg" /><text x="28" y="14" class="pill-txt">Python</text>
+      <rect x="63" y="0" width="80" height="21" class="pill-bg" /><text x="103" y="14" class="pill-txt">Discord API</text>
+      <rect x="150" y="0" width="76" height="21" class="pill-bg" /><text x="188" y="14" class="pill-txt" fill="#EC4899">WebSockets</text>
+      <rect x="233" y="0" width="60" height="21" class="pill-bg" /><text x="263" y="14" class="pill-txt" fill="#00F5D4">Asyncio</text>
+
+      <rect x="0" y="28" width="90" height="21" class="pill-bg" /><text x="45" y="42" class="pill-txt">Voice Stream</text>
+      <rect x="97" y="28" width="78" height="21" class="pill-bg" /><text x="136" y="42" class="pill-txt">Audit Logs</text>
+      <text x="342" y="42" class="repo-tag">discord-mod-bot</text>
+    </g>
+  </g>
+</svg>
