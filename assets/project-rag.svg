@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 215" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B14" />
+      <stop offset="55%" stop-color="#14112E" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="neon-tri" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <pattern id="iso-grid" width="32" height="18.48" patternUnits="userSpaceOnUse">
+      <path d="M 0 9.24 L 16 0 L 32 9.24 L 16 18.48 Z" fill="none" stroke="#8B5CF6" stroke-width="0.5" stroke-opacity="0.22" />
+    </pattern>
+  </defs>
+  <style>
+    @keyframes pulse { 0%, 100% { stroke-opacity: 0.4; } 50% { stroke-opacity: 1; } }
+    @keyframes nodeBlink { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+    .border-glow { fill: none; stroke: url(#neon-tri); stroke-width: 1.5; rx: 14; animation: pulse 3.8s ease-in-out infinite; }
+    .title { font-family: 'Segoe UI', sans-serif; font-size: 14.5px; font-weight: 700; fill: #F8FAFC; }
+    .sub { font-family: 'Segoe UI', monospace; font-size: 10px; font-weight: 700; fill: #00F5D4; letter-spacing: 1.2px; }
+    .desc { font-family: 'Segoe UI', sans-serif; font-size: 11px; fill: #CBD5E1; }
+    .pill-bg { fill: #1E1B4B; stroke: #4C1D95; stroke-width: 1; rx: 6; }
+    .pill-txt { font-family: monospace; font-size: 9.5px; font-weight: 600; fill: #38BDF8; text-anchor: middle; }
+    .node { animation: nodeBlink 2.4s ease-in-out infinite; }
+  </style>
+
+  <rect width="400" height="215" rx="14" fill="url(#bg)" />
+  <rect width="400" height="215" rx="14" fill="url(#iso-grid)" />
+  
+  <g transform="translate(290, 72)" opacity="0.22">
+    <polygon points="35,0 70,20 70,60 35,80 0,60 0,20" fill="none" stroke="#EC4899" stroke-width="1.2" />
+    <polyline points="0,20 35,40 70,20" fill="none" stroke="#00F5D4" stroke-width="1.2" />
+    <line x1="35" y1="40" x2="35" y2="80" stroke="#8B5CF6" stroke-width="1.2" />
+  </g>
+  <rect x="1" y="1" width="398" height="213" class="border-glow" />
+
+  <text x="20" y="26" class="sub">// ASYNC REST &amp; HYBRID VECTOR RAG</text>
+  <text x="20" y="47" class="title">Notes &amp; Auth API + Hybrid RAG</text>
+
+  <g transform="translate(334, 16)">
+    <rect width="46" height="46" rx="10" fill="#1E1B4B" stroke="url(#neon-tri)" stroke-width="1.2" />
+    <polygon points="23,8 36,15 36,31 23,38 10,31 10,15" fill="none" stroke="#8B5CF6" stroke-width="1.6" />
+    <circle cx="23" cy="23" r="4" fill="#00F5D4" class="node" />
+    <line x1="23" y1="8" x2="23" y2="19" stroke="#00F5D4" stroke-width="1.4" />
+    <line x1="36" y1="31" x2="26.5" y2="25" stroke="#EC4899" stroke-width="1.4" />
+    <line x1="10" y1="31" x2="19.5" y2="25" stroke="#38BDF8" stroke-width="1.4" />
+  </g>
+
+  <text x="20" y="74" class="desc">High-concurrency FastAPI architecture with PyJWT auth, Redis</text>
+  <text x="20" y="90" class="desc">caching, Qdrant dense/sparse vector storage, Ollama local LLMs,</text>
+  <text x="20" y="106" class="desc">and Reciprocal Rank Fusion (RRF) hybrid retrieval.</text>
+
+  <line x1="20" y1="124" x2="380" y2="124" stroke="#4C1D95" stroke-width="1.2" />
+
+  <g transform="translate(20, 138)">
+    <rect x="0" y="0" width="66" height="22" class="pill-bg" /><text x="33" y="14" class="pill-txt">FastAPI</text>
+    <rect x="74" y="0" width="96" height="22" class="pill-bg" /><text x="122" y="14" class="pill-txt">SQLAlchemy 2.0</text>
+    <rect x="178" y="0" width="88" height="22" class="pill-bg" /><text x="222" y="14" class="pill-txt">PostgreSQL 17</text>
+    <rect x="274" y="0" width="56" height="22" class="pill-bg" /><text x="302" y="14" class="pill-txt">Redis</text>
+
+    <rect x="0" y="30" width="62" height="22" class="pill-bg" /><text x="31" y="44" class="pill-txt" fill="#00F5D4">Qdrant</text>
+    <rect x="70" y="30" width="62" height="22" class="pill-bg" /><text x="101" y="44" class="pill-txt" fill="#EC4899">Ollama</text>
+    <rect x="140" y="30" width="96" height="22" class="pill-bg" /><text x="188" y="44" class="pill-txt">RRF Hybrid RAG</text>
+    <text x="360" y="45" font-family="monospace" font-size="11" font-weight="700" fill="#00F5D4" text-anchor="end">REPO ↗</text>
+  </g>
+</svg>
