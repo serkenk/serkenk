@@ -29,9 +29,9 @@
         Computer Engineer and Software Developer specializing in <b>asynchronous Python backends</b>, <b>Hybrid RAG pipelines</b>, and <b>real-time Computer Vision systems</b>.
       </p>
       <ul>
-        <li><b>Backend & Vector Search:</b> Designing high-concurrency REST APIs with FastAPI, SQLAlchemy 2.0, PostgreSQL 17, Redis, Qdrant, and Ollama local LLMs.</li>
+        <li><b>Backend & Vector Search:</b> Designing high-concurrency REST APIs with FastAPI, SQLAlchemy 2.0, PostgreSQL, Redis, Qdrant, and Ollama local LLMs.</li>
         <li><b>Real-Time Computer Vision:</b> Building modular plugin-based YOLOv8 inference pipelines, face recognition systems (90%+ accuracy), and multi-stream RTSP processing.</li>
-        <li><b>Event-Driven Systems & IoT:</b> Implementing trigger-based blackbox video buffering, MQTT JSON telemetry, WebSockets, and multithreaded execution.</li>
+        <li><b>Event-Driven Systems & IoT:</b> Implementing event-driven ring buffer video buffering, MQTT JSON telemetry, WebSockets, and multithreaded execution.</li>
         <li><b>Engineering Discipline:</b> Enforcing static type checking (Mypy), Ruff linting, isolated Pytest suites, and Dockerized environments.</li>
       </ul>
     </td>
@@ -44,7 +44,7 @@
         <li><b>3D & Interactive Engines:</b> Modeling, shading, and real-time environment workflows in <i>Blender</i>, <i>Godot</i>, and <i>Unity</i>.</li>
         <li><b>UI & Visual Communication:</b> Designing clean dark-mode desktop interfaces, telemetry dashboards, and cohesive visual systems.</li>
         <li><b>Experience:</b> Software Developer Internships at <i>Creamobile</i> & <i>Artpap.co</i>, plus Freelance automation systems.</li>
-        <li><b>Languages:</b> Turkish (Native) • English (Fluent)</li>
+        <li><b>Languages:</b> Turkish (Native) • English (Advanced / Professional working proficiency)</li>
       </ul>
     </td>
   </tr>
@@ -79,7 +79,7 @@
     <img src="https://img.shields.io/badge/🧠_Hybrid_RAG_API-1E1B4B?style=for-the-badge&logo=github&logoColor=00F5D4" alt="Notes & Auth API + Hybrid RAG" />
   </a>
   <a href="https://github.com/serkenk">
-    <img src="https://img.shields.io/badge/👁️_Modular_CV_Engine-1E1B4B?style=for-the-badge&logo=github&logoColor=EC4899" alt="Modular Computer Vision Engine" />
+    <img src="https://img.shields.io/badge/👁️_Modular_CV_Engine_(Private)-1E1B4B?style=for-the-badge&logo=github&logoColor=EC4899" alt="Modular Computer Vision Engine (Private Repository / Internship Project)" />
   </a>
   <a href="https://github.com/serkenk/phonetic-transliteration-tr-gr">
     <img src="https://img.shields.io/badge/🔤_Phonetic_TR⇄GR-1E1B4B?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Phonetic Transliterator" />
@@ -87,6 +87,8 @@
   <a href="https://github.com/serkenk/discord-moderator-bot">
     <img src="https://img.shields.io/badge/🤖_Discord_Voice_Bot-1E1B4B?style=for-the-badge&logo=github&logoColor=00F5D4" alt="Discord Automation & Voice Bot" />
   </a>
+  <br/>
+  <sub><i>* Modular CV Engine is hosted in a private repository (internship project).</i></sub>
 </div>
 
 <br/>
