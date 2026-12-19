@@ -208,7 +208,7 @@
       <circle cx="22" cy="14" r="1.5" fill="#00F5D4" class="pulse-node" />
       <path d="M21 22 C24 22 25 26 22 29" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" />
     </g>
-    <text x="49" y="69" class="label">PostgreSQL 17</text>
+    <text x="49" y="69" class="label">PostgreSQL</text>
   </g>
 
   <g transform="translate(361, 156)">
