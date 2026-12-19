@@ -29,10 +29,10 @@
         Computer Engineer and Software Developer specializing in <b>asynchronous Python backends</b>, <b>Hybrid RAG pipelines</b>, and <b>real-time Computer Vision systems</b>.
       </p>
       <ul>
-        <li><b>Backend & Vector Search:</b> Designing high-concurrency REST APIs with FastAPI, SQLAlchemy 2.0, PostgreSQL, Redis, Qdrant, and Ollama local LLMs.</li>
+        <li><b>Backend & Vector Search:</b> Designing high-concurrency REST APIs with FastAPI, SQLAlchemy 2.0, Alembic, PostgreSQL, Redis, Qdrant, Ollama local LLMs, and OpenAI SDK.</li>
         <li><b>Real-Time Computer Vision:</b> Building modular plugin-based YOLOv8 inference pipelines, face recognition systems (90%+ accuracy), and multi-stream RTSP processing.</li>
         <li><b>Event-Driven Systems & IoT:</b> Implementing event-driven ring buffer video buffering, MQTT JSON telemetry, WebSockets, and multithreaded execution.</li>
-        <li><b>Engineering Discipline:</b> Enforcing static type checking (Mypy), Ruff linting, isolated Pytest suites, and Dockerized environments.</li>
+        <li><b>Engineering Discipline:</b> Enforcing static type checking (Mypy), Ruff linting, isolated Pytest suites, Dockerized environments, and GitHub Actions (CI/CD).</li>
       </ul>
     </td>
     <td width="48%" valign="top">
@@ -59,7 +59,7 @@
 ### 🛠️ Tech Stack
 
 <div align="center">
-  <img src="./assets/tech-stack.svg?v=3" width="100%" alt="Technology Stack - Core Languages, Backend, AI, Computer Vision & 3D" />
+  <img src="./assets/tech-stack.svg?v=4" width="100%" alt="Technology Stack - Core Languages, Backend, AI, Computer Vision & 3D" />
 </div>
 
 <br/>
@@ -71,7 +71,7 @@
 ### 🚀 Featured Software Systems
 
 <div align="center">
-  <img src="./assets/featured-projects.svg?v=1" width="100%" alt="Featured Software Systems" />
+  <img src="./assets/featured-projects.svg?v=2" width="100%" alt="Featured Software Systems" />
 
   <br/><br/>
 
